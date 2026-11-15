@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <!-- Importing external CSS -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <main id="wrapper">
+        <header id="page-header">
+            <h1 class="title">Website Title</h1>
+        </header>
+        <nav class="menu">
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="#">About</a>
+                </li>
+                <li>
+                    <a class="active" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        <section class="contact">
+            <h2 class="contct-title">Contact Us</h2>
+            <form name="cont-frm">
+                <table cellpadding="7">
+                    <tbody>
+                        <tr>
+                            <td>Name</td>
+                            <td><input type="text" class="input-txt" name="fullname" required placeholder="Enter your name"></td>
+                        </tr>
+                        <tr>
+                            <td>Email-ID</td>
+                            <td><input type="email" class="input-txt" name="email_id" required placeholder="Enter your email"></td>
+                        </tr>
+                        <tr>
+                            <td>Message</td>
+                            <td><textarea class="tarea" required placeholder="Enter your message"></textarea></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>
+                                <input type="submit" class="btn" name="ok" value="Send">
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
