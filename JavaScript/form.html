@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <script type="text/javascript" src="validate.js"></script>
+</head>
+<body>
+    <h1>User Registration</h1>
+    <form name="frm" onsubmit="return formValidate();">
+        <table cellpadding="7">
+            <tbody>
+                <tr>
+                    <td>Name</td>
+                    <td><input type="text" name="fname" id="fname" placeholder="Enter your first name"></td>
+                </tr>
+                <tr>
+                    <td>Last Name</td>
+                    <td><input type="text" name="lname" id="lname" placeholder="Enter your last name"></td>
+                </tr>
+                <tr>
+                    <td>Email-ID</td>
+                    <td><input type="email" name="email_id" id="email_id" placeholder="Enter your email"></td>
+                </tr>
+                <tr>
+                    <td>Password</td>
+                    <td><input type="password" name="pwd" id="pwd"></td>
+                </tr>
+                <tr>
+                    <td>Date of birth</td>
+                    <td>
+                        <input type="date" name="dob" id="dob">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Gender</td>
+                    <td>
+                        <input type="radio" id="gender" name="gender" value="Male">Male
+                        <input type="radio" id="gender" name="gender" value="Female">Female
+                    </td>
+                </tr>
+                <tr>
+                    <td>Language</td>
+                    <td>
+                        <input type="checkbox" name="lang" id="lang" value="C">C
+                        <input type="checkbox" name="lang" id="lang" value="C++">C++
+                        <input type="checkbox" name="lang" id="lang" value="Python">Python
+                    </td> 
+                </tr>
+                <tr>
+                    <td>Select image</td>
+                    <td><input type="file" name="ff" id="ff"></td>
+                </tr>
+                <tr>
+                    <td>Address</td>
+                    <td>
+                        <textarea name="address" id="address" rows="3" cols="22"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Select City</td>
+                    <td>
+                        <select name="city" id="city">
+                            <option value="" selected>-Select City-</option>
+                            <option value="Kolkata">Kolkata</option>
+                            <option value="Delhi">Delhi</option>
+                            <option value="Mumbai">Mumbai</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center"><input type="submit" name="ok" value="Register"></td>
+                </tr>
+            </tbody>
+        </table>
+        
+    </form>
+</body>
+</html>
